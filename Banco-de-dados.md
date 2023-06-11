@@ -1,5 +1,5 @@
 # Convenções de nomenclatura
-- Lower camel case (lowerCamelCase)
+- Utilizar "lower camel case" (lowerCamelCase) em todos os campos
 - ID sempre em maíusculas
 
 ## Coleções
