@@ -1,2 +1,1 @@
-A documentação está disponível no repositório https://github.com/cacic-fct/fct-app-docs
-
+A documentação está disponível no repositório [cacic-fct/fct-app-docs](https://github.com/cacic-fct/fct-app-docs).
